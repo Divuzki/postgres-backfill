@@ -1,0 +1,26 @@
+{
+  "commit": "cf718d3fc5cac3c9f883591d0ea9ab0941b4f082",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "rows": 20000,
+  "paused_at": 200,
+  "mismatches": 0,
+  "errors": 0,
+  "latency": {
+    "before": {
+      "write_read_pairs": 42,
+      "p50_ms": 14.475149997451808,
+      "p95_ms": 26.241100000333972
+    },
+    "during": {
+      "write_read_pairs": 177,
+      "p50_ms": 16.52499999909196,
+      "p95_ms": 62.93639999057632
+    },
+    "after": {
+      "write_read_pairs": 37,
+      "p50_ms": 18.622100003995,
+      "p95_ms": 29.23670000745915
+    }
+  }
+}
